@@ -1,0 +1,2 @@
+Summary for C:\Users\Docker\AppData\Local\Temp\fastclient-readable\unprotected.jar
+Decompiled with CFR 0.152
