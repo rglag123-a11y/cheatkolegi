@@ -1,0 +1,3 @@
+Moon GUI font assets from user-provided src_decompiled/assets/moondlc/fonts.
+Source fabric.mod.json declares CC0-1.0.
+Regular, Medium, SemiBold OTF files are unmodified.

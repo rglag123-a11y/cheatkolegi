@@ -1,0 +1,9 @@
+Sprites copied without modification from the user-provided Moon source dump:
+C:/Users/filip/Desktop/moon anticrack team/src_decompiled/assets/moondlc
+
+star.png, firefly.png, bloom.png, glow.png, spark.png: images/particles/
+circle.png: images/circle/lean.png
+
+The source fabric.mod.json declares CC0-1.0.
+Particle behaviours are reconstructed for Minecraft 1.21.11; the original
+obfuscated 1.21.4 implementation is not bundled or executed.

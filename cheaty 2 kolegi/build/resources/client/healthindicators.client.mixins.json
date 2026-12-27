@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "healthindicators.main.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftClientMixin",
+    "MinecraftClientAccessor",
+    "ClientPlayerEntityMixin",
+    "ClientConnectionMixin",
+    "KeyBindingMixin",
+    "MouseMixin",
+    "CameraMixin",
+    "GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,10 @@
+Category icons: original Minecraft Java Edition 1.21.11 textures, Mojang Studios / Microsoft.
+Extracted from the installed Minecraft client; no Twemoji graphics used.
+mc-all.png: assets/minecraft/textures/item/compass_16.png
+mc-combat.png: assets/minecraft/textures/item/diamond_sword.png
+mc-movement.png: assets/minecraft/textures/item/feather.png
+mc-visuals.png: assets/minecraft/textures/item/ender_eye.png
+mc-blocks.png: assets/minecraft/textures/block/grass_block_side.png
+mc-client.png: assets/minecraft/textures/item/redstone.png
+mc-player.png: assets/minecraft/textures/item/totem_of_undying.png
+mc-world.png: assets/minecraft/textures/block/oak_sapling.png

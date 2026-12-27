@@ -1,0 +1,16 @@
+Lucide icons — https://lucide.dev/
+Sources: https://github.com/lucide-icons/lucide/tree/main/icons
+Downloaded 2026-10-21. Stroke width adjusted to 1.8; rendered locally at 4x size.
+
+all: layout-grid
+combat: swords
+movement: footprints
+visuals: eye
+blocks: box
+client: sliders-horizontal
+player: user-round
+world: globe
+search: search
+close: x
+arrow: chevron-right
+keyboard: keyboard

@@ -1,0 +1,20 @@
+SoupAPI visual adaptations
+
+Source: https://github.com/Pa-dej/SoupAPI-recode
+Revision: 7dc3449390a18a18fbc7d865ba78888a20d1d2f1
+Author: Pa-dej / SoupAPI contributors.
+The upstream fabric.mod.json declares GPL-3.0; its README also credits
+ThunderHack-Recode (GPL-3.0). See licenses/GPL-3.0-SoupAPI.txt.
+
+Adapted on 2026-11-09 for Minecraft 1.21.11: TargetRender Legacy/Spiral/Topka,
+JumpCircles, HitBubbles, Trails, PotionsHud, ChinaHat, palette interpolation
+and SF Bold font rasterization. Native rendering/event adapters, lifecycle
+bounds and corrections to invalid alpha/duration values were added.
+
+The textures under assets/healthindicators/soup/textures and sf_bold.ttf
+are reproduced from that revision. sf_7_* and sf_8_* font atlases and
+metrics are generated from the supplied font. The upstream checkout does
+not contain a separate font license; upstream provenance is retained here.
+These third-party components are not covered by this project's CC0 template
+license. Corresponding modified source must accompany distribution under
+the applicable upstream terms.

@@ -1,0 +1,3 @@
+Country flag icons: https://github.com/lipis/flag-icons
+Original SVG: flags/4x3/us.svg and flags/4x3/il.svg
+MIT license, bundled in FLAGS-LICENSE.txt.

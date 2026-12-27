@@ -1,0 +1,1 @@
+Sky caption layout, motion and glyph glow adapted from the local liquid-player project (pl.wintercode.liquidplayer), supplied for integration by the project owner. Montserrat font is redistributed unchanged under SIL OFL 1.1; see LYRICS-FONT-LICENSE.txt.
