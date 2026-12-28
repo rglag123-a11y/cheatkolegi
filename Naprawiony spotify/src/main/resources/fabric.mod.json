@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "spotifymusic",
+	"version": "${version}",
+	"name": "SpotifyMusic",
+	"description": "Nakładka z aktualnie granym utworem: wykonawca, tytuł i okładka albumu. Panel wyglądu pod klawiszem O.",
+	"authors": [
+		"SpotifyMusic"
+	],
+	"license": "MIT",
+	"icon": "assets/spotifymusic/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"pl.spotifymusic.SpotifyMusicClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.9",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

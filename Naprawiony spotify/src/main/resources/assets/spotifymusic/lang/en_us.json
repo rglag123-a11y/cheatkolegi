@@ -1,0 +1,11 @@
+{
+	"key.category.spotifymusic": "SpotifyMusic",
+	"key.spotifymusic.open_settings": "SpotifyMusic panel",
+	"key.spotifymusic.play_pause": "Play / pause",
+	"key.spotifymusic.next": "Next track",
+	"key.spotifymusic.previous": "Previous track",
+	"spotifymusic.style.mleczny": "Milky",
+	"spotifymusic.style.transparentny": "Transparent",
+	"spotifymusic.style.przeswitujacy": "Translucent",
+	"spotifymusic.style.przezroczysty": "Clear"
+}
